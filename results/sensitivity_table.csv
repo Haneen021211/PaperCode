@@ -1,0 +1,7 @@
+variant,features,files,defect_rate,auc,pr_auc,top10
+"all test snapshots, broad labels",Static,12867,0.041,0.827,0.225,45.966
+"all test snapshots, broad labels",Combined,12867,0.041,0.834,0.246,49.906
+without the last two snapshots,Static,9155,0.025,0.847,0.194,54.148
+without the last two snapshots,Combined,9155,0.025,0.866,0.205,60.699
+strict labels (high-confidence fixes only),Static,12867,0.015,0.834,0.125,55.838
+strict labels (high-confidence fixes only),Combined,12867,0.015,0.855,0.154,61.421

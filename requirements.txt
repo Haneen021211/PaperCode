@@ -1,0 +1,21 @@
+# Libraries used by the notebooks. Colab already provides most of them.
+# Before publishing, replace the lines below with the exact versions from your run:
+#   pip freeze | grep -i -E "scikit-learn|pandas|numpy|scipy|matplotlib|joblib|lizard|gradio"
+geopandas==1.2.1
+gradio==6.33.0
+gradio_client==2.7.2
+hf-gradio==0.4.1
+joblib==1.6.0
+lizard==1.26.1
+matplotlib==3.10.0
+matplotlib-inline==0.2.2
+matplotlib-venn==1.1.2
+numpy==2.4.6
+pandas==2.2.3
+pandas-datareader==0.11.1
+pandas-gbq==0.30.0
+pandas-stubs==2.2.3.250527
+scikit-learn==1.6.1
+scipy==1.16.3
+sklearn-pandas==2.2.0
+
